@@ -1,0 +1,14 @@
+# Ignore all node_modules (including inside Assignments & Experiments)
+node_modules/
+
+# Ignore downloaded npm/package caches and logs
+.npm/
+.cache/
+*.log
+npm-debug.log*
+
+# Ignore environment secrets & editor/OS files
+.env
+.vscode/
+.DS_Store
+Thumbs.db
